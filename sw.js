@@ -1,6 +1,6 @@
 /* Sayfa kilitlidir: içerik paket.bin içinde şifreli durur. Kodu bilen telefonda açılır, sonra internetsiz de çalışır. */
 "use strict";
-const SURUM = "f7aeff9edf69", TUZ = "1DFA6kDuGyYG640NG/seBQ==", TUR = 600000, ON = "mm-", KABUK = ON + "k-" + SURUM, ICERIK = ON + "i-" + SURUM, DOSYA = ["./", "kapi.js"];
+const SURUM = "0cec587cb7e2", TUZ = "1DFA6kDuGyYG640NG/seBQ==", TUR = 600000, ON = "mm-", KABUK = ON + "k-" + SURUM, ICERIK = ON + "i-" + SURUM, DOSYA = ["./", "kapi.js"];
 const TURLER = { html: "text/html; charset=utf-8", css: "text/css; charset=utf-8", js: "application/javascript; charset=utf-8", json: "application/json", webmanifest: "application/manifest+json", png: "image/png", webp: "image/webp", woff2: "font/woff2" };
 
 /* anahtar bu telefonda ayrı bir kasada durur */
