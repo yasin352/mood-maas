@@ -1,6 +1,6 @@
 /* Sayfa kilitlidir: içerik paket.bin içinde şifreli durur. Kodu bilen telefonda açılır, sonra internetsiz de çalışır. */
 "use strict";
-const SURUM = "757bf8a0d3ec", TUZ = "1DFA6kDuGyYG640NG/seBQ==", TUR = 600000, ON = "mm-", KABUK = ON + "k-" + SURUM, ICERIK = ON + "i-" + SURUM, DOSYA = ["./", "kapi.js"];
+const SURUM = "2db3021b1f1e", TUZ = "1DFA6kDuGyYG640NG/seBQ==", TUR = 600000, ON = "mm-", KABUK = ON + "k-" + SURUM, ICERIK = ON + "i-" + SURUM, DOSYA = ["./", "kapi.js"];
 const TURLER = { html: "text/html; charset=utf-8", css: "text/css; charset=utf-8", js: "application/javascript; charset=utf-8", json: "application/json", webmanifest: "application/manifest+json", png: "image/png", webp: "image/webp", woff2: "font/woff2" };
 
 /* giriş kodu ve anahtarı bu telefonda ayrı bir kasada durur. Düz yazıyla değil: telefonun dışarı vermediği bir anahtarla kapatılmış olarak. Eski sürümün düz kaydı da okunur */
